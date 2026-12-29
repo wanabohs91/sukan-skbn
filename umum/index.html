@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sukan SKBN</title>
+<meta name="theme-color" content="#b34700">
+<link rel="stylesheet" href="../gaya.css">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="ikon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Sukan SKBN">
+</head>
+<body class="aplikasi" style="--w:#b34700" data-paparan="umum">
+<iframe id="app" title="Sukan SKBN" allow="clipboard-write; fullscreen"></iframe>
+<div id="lapis" class="lapis" role="status">
+  <img src="ikon-192.png" alt="" width="104" height="104">
+  <h1>Sukan SKBN</h1>
+  <p id="mesej">Memuatkan…</p>
+  <button id="cuba" class="butang" hidden>Cuba semula</button>
+</div>
+<div id="pasang" class="pasang" hidden>
+  <p id="pasangTeks"></p>
+  <button id="pasangYa" class="butang" hidden>Pasang</button>
+  <button id="pasangTutup" class="tutup" aria-label="Tutup">&#10005;</button>
+</div>
+<script src="../aplikasi.js"></script>
+</body>
+</html>
