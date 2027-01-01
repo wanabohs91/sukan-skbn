@@ -2,7 +2,7 @@
   "name": "Sukan SKBN Pencatat",
   "short_name": "Pencatat Sukan",
   "description": "Catat pemenang dan keputusan",
-  "id": "./",
+  "id": "/sukan-skbn/pencatat/",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

@@ -2,7 +2,7 @@
   "name": "Sukan SKBN",
   "short_name": "Sukan SKBN",
   "description": "Keputusan dan kedudukan, tanpa log masuk",
-  "id": "./",
+  "id": "/sukan-skbn/umum/",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

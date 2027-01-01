@@ -2,7 +2,7 @@
   "name": "Sukan SKBN Admin",
   "short_name": "Sukan Admin",
   "description": "Urus kejohanan dan tetapan",
-  "id": "./",
+  "id": "/sukan-skbn/admin/",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

@@ -2,7 +2,7 @@
   "name": "Sukan SKBN Rumah Sukan",
   "short_name": "Rumah Sukan",
   "description": "Guru daftar peserta dan cetak borang",
-  "id": "./",
+  "id": "/sukan-skbn/rumah/",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
